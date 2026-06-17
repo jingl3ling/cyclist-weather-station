@@ -63,7 +63,7 @@ export default function App() {
       if (DEVICE_HOST) {
         setStatus("Updating LED panels…");
         try {
-          await pushState(DEVICE_HOST, state);
+          await pushState(DEVICE_HOST, state, loc);
           setDeviceOnline(true);
           setStatus(`Synced to device · ${new Date().toLocaleTimeString()}`);
         } catch {
